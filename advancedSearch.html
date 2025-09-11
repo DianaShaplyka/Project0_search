@@ -5,22 +5,25 @@
         <link rel = "stylesheet" href = "styles.css">
     </head>
     <body>
+        <div id = links-container>
+            <a class = "links" href="mainSearch.html">Google Search</a>
+        </div>
         <img id="advanced-search-logo" src = "GoogleLogo.png" width="60px">
         <label class="labels" id="title-label">Advanced Search</label>
         <hr id = "line">
-        <form>
+        <form action="https://google.com/search">
             <label class="labels" id="top-of-the-form-label">Find pages with...</label>
             <label class="input-labels">all these words:</label>
-            <input class="input-fields" type="text">
+            <input class="input-fields" type="text" name = "q">
             <br>
             <label class="input-labels">this exact word or phrase:</label>
-            <input class="input-fields" type="text">
+            <input class="input-fields" type="text" name="as_epq">
             <br>
             <label class="input-labels">any of these words:</label>
-            <input class="input-fields" type="text">
+            <input class="input-fields" type="text" name="as_oq">
             <br>
             <label class="input-labels">none of these words:</label>
-            <input class="input-fields" type="text">
+            <input class="input-fields" type="text" name="as_eq">
             <br>
             <input id="advanced-search-button" type="submit" value="Advanced Search">
         </form>
